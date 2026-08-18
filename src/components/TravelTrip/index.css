@@ -1,0 +1,353 @@
+/*  Write your CSS here */
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Roboto:wght@400;500;600;700&display=swap');
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.trip-container {
+  display: flex;
+  width: 900px;
+  min-height: 580px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 32%;
+  background-color: #ffffff;
+  padding: 40px 28px;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-title {
+  color: #304766;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0 0 36px 0;
+  font-family: 'Bree Serif', serif;
+}
+
+.steps-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.step-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  color: #64748b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}
+
+.active-step-circle {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.step-icon-img {
+  width: 28px;
+  height: 28px;
+}
+
+.step-text {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+  font-weight: 500;
+  font-family: 'Roboto', sans-serif;
+}
+
+.active-step-text {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.completed-step-text {
+  color: #334155;
+}
+
+/* Content Area */
+.content-area {
+  width: 68%;
+  background-color: #304766;
+  padding: 48px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.step-heading {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 8px 0;
+  font-family: 'Bree Serif', serif;
+}
+
+.step-subheading {
+  color: #cbd5e1;
+  font-size: 13px;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-wrapper {
+  width: 100%;
+  max-width: 440px;
+}
+
+.step-form-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* Form Controls */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 6px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-input {
+  height: 38px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0 12px;
+  font-size: 13px;
+  color: #334155;
+  outline: none;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-input::placeholder {
+  color: #94a3b8;
+  font-family: 'Roboto', sans-serif;
+}
+
+.form-input:focus {
+  border-color: #3b82f6;
+}
+
+.error-msg {
+  color: #ef4444;
+  font-size: 11px;
+  margin: 4px 0 0 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Counter Controls */
+.guest-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.guest-row:last-of-type {
+  border-bottom: none;
+}
+
+.guest-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.guest-subtitle {
+  font-size: 12px;
+  color: #64748b;
+  margin: 2px 0 0 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.counter-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.counter-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #334155;
+  font-weight: 500;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.counter-value {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 16px;
+  text-align: center;
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Travel Assistance Checkbox */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.checkbox-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+}
+
+.assistance-select-group {
+  margin-top: 10px;
+}
+
+/* Confirmation Summary Details */
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.summary-label {
+  font-weight: 600;
+  color: #475569;
+  font-family: 'Roboto', sans-serif;
+}
+
+.summary-value {
+  color: #334155;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Action Buttons */
+.button-container {
+  display: flex;
+  margin-top: 24px;
+}
+
+.right-aligned {
+  justify-content: flex-end;
+}
+
+.space-between {
+  justify-content: space-between;
+}
+
+.primary-btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+}
+
+.secondary-btn {
+  background-color: #dbeafe;
+  color: #2563eb;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Success Card */
+.success-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 30px;
+}
+
+.success-icon {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 16px;
+}
+
+.success-heading {
+  color: #304766;
+  font-size: 26px;
+  font-weight: 400;
+  margin: 0 0 6px 0;
+  font-family: 'Bree Serif', serif;
+}
+
+.success-desc {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0 0 24px 0;
+  font-family: 'Roboto', sans-serif;
+}
